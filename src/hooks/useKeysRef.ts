@@ -17,11 +17,11 @@ export function useKeysRef() {
 
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
-      keys.current[e.key] = true
+      keys.current[e.key.toLocaleLowerCase()] = true
     }
 
     const handleKeyUp = (e: KeyboardEvent) => {
-      keys.current[e.key] = false
+      keys.current[e.key.toLocaleLowerCase()] = false
     }
 
     const handleBlur = () => {
